@@ -2,6 +2,8 @@
 
 Companion repository for the two-part blog series on GitOps and Sealed Secrets for your homelab Kubernetes cluster.
 
+![ArgoCD dashboard showing deployed applications](docs/images/argocd-dashboard.png)
+
 ## Blog Series
 
 | Part | Title | Topics |

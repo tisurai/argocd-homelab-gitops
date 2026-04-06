@@ -234,6 +234,8 @@ Open the ArgoCD UI. You should see the `demo-app` application appear and immedia
 
 Within a minute or two, it transitions to **Healthy** and **Synced**.
 
+![ArgoCD dashboard showing applications in Healthy and Synced state](images/argocd-dashboard.png)
+
 Verify from the terminal:
 
 ```bash
