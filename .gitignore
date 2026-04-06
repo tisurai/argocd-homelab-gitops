@@ -1,0 +1,4 @@
+# Plain Kubernetes secrets — never commit these
+demo-app-secret.yaml
+*-secret.yaml
+!*-secret-sealed.yaml
